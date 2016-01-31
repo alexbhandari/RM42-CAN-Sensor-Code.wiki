@@ -10,4 +10,4 @@
 - [[Support Methods|Debug Support Files]]
 
 ## C++
-- [[C++ Environment Setup|C++]]
+- [[C++ Environment Setup|Cpp]]
