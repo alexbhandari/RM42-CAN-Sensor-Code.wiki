@@ -1,6 +1,7 @@
 # ADC Code-base
 
-`/** @fn void adcStartConversion(adcBASE_t *adc, uint32 group)
+`
+/** @fn void adcStartConversion(adcBASE_t *adc, uint32 group)
 *   @brief Starts an ADC conversion
 *   @param[in] adc Pointer to ADC module:
 *              - adcREG1: ADC1 module pointer
@@ -14,7 +15,8 @@
 */
 /* SourceId : ADC_SourceId_002 */
 /* DesignId : ADC_DesignId_002 */
-/* Requirements : HL_SR186 */`
+/* Requirements : HL_SR186 */
+`
 `/** @fn void adcStopConversion(adcBASE_t *adc, uint32 group)
 *   @brief Stops an ADC conversion
 *   @param[in] adc Pointer to ADC module:
