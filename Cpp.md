@@ -1,3 +1,5 @@
+TI example code is written in C but supports C++. All user code generated will be organized using classes. An example follows.
+
 ```cpp
 /* Include Files */
 
