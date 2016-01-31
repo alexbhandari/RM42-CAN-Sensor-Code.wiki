@@ -1,5 +1,5 @@
     #include "adc.h"
-    
+1
     /** @fn void adcGetSingleData(adcBASE_t *adc, unsigned group, adcData_t *data)
     *   @brief Get single converted ADC value
     *   @param[in] adc Pointer to ADC module:
@@ -29,7 +29,7 @@
         *           The user is responsible to initialize the message box.
         */
     }
-    
+2
     /** @fn void adcStartConversion_selChn(adcBASE_t *adc, unsigned channel, unsigned fifo_size, unsigned group)
     *   @brief Starts an ADC conversion
     *   @param[in] adc Pointer to ADC module:
