@@ -1,4 +1,4 @@
-```c
+```cpp
 /* Include Files */
 
 #include "sys_common.h"
