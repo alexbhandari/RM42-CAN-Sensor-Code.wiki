@@ -1,10 +1,10 @@
 # Welcome to the RM42-CAN-Sensor-Code wiki!
 
-## [[ADC Code Base|ADC]]
+## ADC Code Base
 - [[ADC library|ADC.h]]
 - [[Support Methods|ADC Support Files]]
 
-## [[CAN Code Base|CAN]]
+## CAN Code Base
 
-## [[Debug Code Base|Debug]]
+## Debug Code Base
 - [[Support Methods|Debug Support Files]]
