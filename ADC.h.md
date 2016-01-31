@@ -1,5 +1,3 @@
-# ADC Code-base
-    
 Methods from ADC.c library
 
     /** @fn void adcStartConversion(adcBASE_t *adc, uint32 group)
