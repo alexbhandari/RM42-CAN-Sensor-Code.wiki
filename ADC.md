@@ -1,5 +1,7 @@
 # ADC Code-base
     
+Methods from ADC.c library
+
     /** @fn void adcStartConversion(adcBASE_t *adc, uint32 group)
     *   @brief Starts an ADC conversion
     *   @param[in] adc Pointer to ADC module:
@@ -12,7 +14,7 @@
     *   This function starts a conversion of the ADC hardware group.
     *
     */
-    
+
     
     /** @fn void adcStopConversion(adcBASE_t *adc, uint32 group)
     *   @brief Stops an ADC conversion
@@ -27,7 +29,7 @@
     *   This function stops a conversion of the ADC hardware group.
     *
     */
-    
+
     
     /** @fn void adcResetFiFo(adcBASE_t *adc, uint32 group)
     *   @brief Resets FiFo read and write pointer.
@@ -41,7 +43,7 @@
     *   This function resets the FiFo read and write pointers.
     *
     */
-    
+
     
     /** @fn uint32 adcGetData(adcBASE_t *adc, uint32 group, adcData_t *data)
     *   @brief Gets converted a ADC values
@@ -58,7 +60,7 @@
     *   This function writes a ADC message into a ADC message box.
     *
     */
-    
+
     
     /** @fn uint32 adcIsFifoFull(adcBASE_t *adc, uint32 group)
     *   @brief Checks if FiFo buffer is full
@@ -76,7 +78,7 @@
     *   This function checks FiFo buffer status.
     *
     */
-    
+
     
     /** @fn uint32 adcIsConversionComplete(adcBASE_t *adc, uint32 group)
     *   @brief Checks if Conversion is complete
@@ -94,7 +96,7 @@
     *   This function checks if conversion is complete.
     *
     */
-    
+
     
     /** @fn void adcCalibration(adcBASE_t *adc)
     *   @brief Computes offset error using Calibration mode
@@ -103,7 +105,7 @@
     *   This function computes offset error using Calibration mode
     *
     */
-    
+
     
     /** @fn void adcMidPointCalibration(adcBASE_t *adc)
     *   @brief Computes offset error using Mid Point Calibration mode
@@ -113,7 +115,7 @@
     *   This function computes offset error using Mid Point Calibration mode
     *
     */
-    
+
     
     /** @fn void adcEnableNotification(adcBASE_t *adc, uint32 group)
     *   @brief Enable notification
